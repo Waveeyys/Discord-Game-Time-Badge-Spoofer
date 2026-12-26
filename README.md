@@ -298,6 +298,3 @@
 ## Notes
 
 - **Breaks Discord ToS** — your account, your risk
-
-## Support Server
-- https://discord.gg/idn
